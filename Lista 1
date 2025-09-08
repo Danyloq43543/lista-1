@@ -1,0 +1,32 @@
+//int a = int.Parse(Console.ReadLine());
+//int b = int.Parse(Console.ReadLine());
+//Console.WriteLine(a * a + b * b);
+
+//int a = int.Parse(Console.ReadLine());
+//int b = int.Parse(Console.ReadLine());
+//Console.WriteLine((a + b) * (a+b));
+
+
+//int a = int.Parse(Console.ReadLine());
+//int b = int.Parse(Console.ReadLine());
+//Console.WriteLine((a - b) * (a-b) * (a-b));
+
+
+
+//int a = int.Parse(Console.ReadLine());
+//int b = int.Parse(Console.ReadLine());
+//int c = int.Parse(Console.ReadLine());
+//Console.WriteLine( a * b * c);
+
+
+
+//int a = int.Parse(Console.ReadLine());
+//int b = int.Parse(Console.ReadLine());
+//Console.WriteLine( 2 *(a + b));
+
+//int brutto = int.Parse(Console.ReadLine());
+//Console.WriteLine(brutto/1.23);
+
+int a = int.Parse(Console.ReadLine());
+int b = int.Parse(Console.ReadLine());
+Console.WriteLine(a/b);
